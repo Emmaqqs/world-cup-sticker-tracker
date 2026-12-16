@@ -1,0 +1,7842 @@
+[
+  {
+    "code": "00",
+    "normalized_code": "00",
+    "title": "Panini Logo",
+    "section": "Intro",
+    "country": "Intro",
+    "type": "standard"
+  },
+  {
+    "code": "FWC1",
+    "normalized_code": "fwc1",
+    "title": "Official Emblem",
+    "section": "Intro",
+    "country": "Intro",
+    "type": "foil"
+  },
+  {
+    "code": "FWC2",
+    "normalized_code": "fwc2",
+    "title": "Official Emblem",
+    "section": "Intro",
+    "country": "Intro",
+    "type": "foil"
+  },
+  {
+    "code": "FWC3",
+    "normalized_code": "fwc3",
+    "title": "Official Mascots",
+    "section": "Intro",
+    "country": "Intro",
+    "type": "standard"
+  },
+  {
+    "code": "FWC4",
+    "normalized_code": "fwc4",
+    "title": "Official Slogan",
+    "section": "Intro",
+    "country": "Intro",
+    "type": "standard"
+  },
+  {
+    "code": "FWC5",
+    "normalized_code": "fwc5",
+    "title": "Official Ball",
+    "section": "Intro",
+    "country": "Intro",
+    "type": "standard"
+  },
+  {
+    "code": "FWC6",
+    "normalized_code": "fwc6",
+    "title": "Canada",
+    "section": "Intro",
+    "country": "Intro",
+    "type": "standard"
+  },
+  {
+    "code": "FWC7",
+    "normalized_code": "fwc7",
+    "title": "Mexico",
+    "section": "Intro",
+    "country": "Intro",
+    "type": "standard"
+  },
+  {
+    "code": "FWC8",
+    "normalized_code": "fwc8",
+    "title": "USA",
+    "section": "Intro",
+    "country": "Intro",
+    "type": "standard"
+  },
+  {
+    "code": "FWC9",
+    "normalized_code": "fwc9",
+    "title": "Italy 1934",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC10",
+    "normalized_code": "fwc10",
+    "title": "Uruguay 1950",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC11",
+    "normalized_code": "fwc11",
+    "title": "West Germany 1954",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC12",
+    "normalized_code": "fwc12",
+    "title": "Brazil 1962",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC13",
+    "normalized_code": "fwc13",
+    "title": "West Germany 1974",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC14",
+    "normalized_code": "fwc14",
+    "title": "Argentina 1986",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC15",
+    "normalized_code": "fwc15",
+    "title": "Brazil 1994",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC16",
+    "normalized_code": "fwc16",
+    "title": "Brazil 2002",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC17",
+    "normalized_code": "fwc17",
+    "title": "Italy 2006",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC18",
+    "normalized_code": "fwc18",
+    "title": "Germany 2014",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "FWC19",
+    "normalized_code": "fwc19",
+    "title": "Argentina 2022",
+    "section": "FIFA World Cup History",
+    "country": "FIFA World Cup History",
+    "type": "standard"
+  },
+  {
+    "code": "MEX1",
+    "normalized_code": "mex1",
+    "title": "Emblem",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "foil"
+  },
+  {
+    "code": "MEX2",
+    "normalized_code": "mex2",
+    "title": "Luis Malagón",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX3",
+    "normalized_code": "mex3",
+    "title": "Johan Vasquez",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX4",
+    "normalized_code": "mex4",
+    "title": "Jorge Sánchez",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX5",
+    "normalized_code": "mex5",
+    "title": "Cesar Montes",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX6",
+    "normalized_code": "mex6",
+    "title": "Jesus Gallardo",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX7",
+    "normalized_code": "mex7",
+    "title": "Israel Reyes",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX8",
+    "normalized_code": "mex8",
+    "title": "Diego Lainez",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX9",
+    "normalized_code": "mex9",
+    "title": "Carlos Rodriguez",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX10",
+    "normalized_code": "mex10",
+    "title": "Edson Alvarez",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX11",
+    "normalized_code": "mex11",
+    "title": "Orbelin Pineda",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX12",
+    "normalized_code": "mex12",
+    "title": "Marcel Ruiz",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX13",
+    "normalized_code": "mex13",
+    "title": "Team Photo",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX14",
+    "normalized_code": "mex14",
+    "title": "Érick Sánchez",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX15",
+    "normalized_code": "mex15",
+    "title": "Hirving Lozano",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX16",
+    "normalized_code": "mex16",
+    "title": "Santiago Giménez",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX17",
+    "normalized_code": "mex17",
+    "title": "Raúl Jiménez",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX18",
+    "normalized_code": "mex18",
+    "title": "Alexis Vega",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX19",
+    "normalized_code": "mex19",
+    "title": "Roberto Alvarado",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "MEX20",
+    "normalized_code": "mex20",
+    "title": "Cesar Huerta",
+    "section": "Mexico",
+    "country": "Mexico",
+    "type": "standard"
+  },
+  {
+    "code": "RSA1",
+    "normalized_code": "rsa1",
+    "title": "Emblem",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "foil"
+  },
+  {
+    "code": "RSA2",
+    "normalized_code": "rsa2",
+    "title": "Ronwen Williams",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA3",
+    "normalized_code": "rsa3",
+    "title": "Sipho Chaine",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA4",
+    "normalized_code": "rsa4",
+    "title": "Aubrey Modiba",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA5",
+    "normalized_code": "rsa5",
+    "title": "Samukele Kabini",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA6",
+    "normalized_code": "rsa6",
+    "title": "Mbekezeli Mbokazi",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA7",
+    "normalized_code": "rsa7",
+    "title": "Khulumani Ndamane",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA8",
+    "normalized_code": "rsa8",
+    "title": "Siyabonga Ngezana",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA9",
+    "normalized_code": "rsa9",
+    "title": "Khuliso Mudau",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA10",
+    "normalized_code": "rsa10",
+    "title": "Nkosinathi Sibisi",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA11",
+    "normalized_code": "rsa11",
+    "title": "Teboho Mokoena",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA12",
+    "normalized_code": "rsa12",
+    "title": "Thalente Mbatha",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA13",
+    "normalized_code": "rsa13",
+    "title": "Team Photo",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA14",
+    "normalized_code": "rsa14",
+    "title": "Bathasi Aubaas",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA15",
+    "normalized_code": "rsa15",
+    "title": "Yaya Sithole",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA16",
+    "normalized_code": "rsa16",
+    "title": "Sipho Mbule",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA17",
+    "normalized_code": "rsa17",
+    "title": "Lyle Foster",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA18",
+    "normalized_code": "rsa18",
+    "title": "Iqraam Rayners",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA19",
+    "normalized_code": "rsa19",
+    "title": "Mohau Nkota",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "RSA20",
+    "normalized_code": "rsa20",
+    "title": "Oswin Appollis",
+    "section": "South Africa",
+    "country": "South Africa",
+    "type": "standard"
+  },
+  {
+    "code": "KOR1",
+    "normalized_code": "kor1",
+    "title": "Emblem",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "foil"
+  },
+  {
+    "code": "KOR2",
+    "normalized_code": "kor2",
+    "title": "Hyeon-woo Jo",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR3",
+    "normalized_code": "kor3",
+    "title": "Seung-Gyu Kim",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR4",
+    "normalized_code": "kor4",
+    "title": "Min-jae Kim",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR5",
+    "normalized_code": "kor5",
+    "title": "Yu-min Cho",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR6",
+    "normalized_code": "kor6",
+    "title": "Young-woo Seol",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR7",
+    "normalized_code": "kor7",
+    "title": "Han-beom Lee",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR8",
+    "normalized_code": "kor8",
+    "title": "Tae-seok Lee",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR9",
+    "normalized_code": "kor9",
+    "title": "Myung-jae Lee",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR10",
+    "normalized_code": "kor10",
+    "title": "Jae-sung Lee",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR11",
+    "normalized_code": "kor11",
+    "title": "In-beom Hwang",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR12",
+    "normalized_code": "kor12",
+    "title": "Kang-in Lee",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR13",
+    "normalized_code": "kor13",
+    "title": "Team Photo",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR14",
+    "normalized_code": "kor14",
+    "title": "Seung-ho Paik",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR15",
+    "normalized_code": "kor15",
+    "title": "Jens Castrop",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR16",
+    "normalized_code": "kor16",
+    "title": "Dongg-yeong Lee",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR17",
+    "normalized_code": "kor17",
+    "title": "Gue-sung Cho",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR18",
+    "normalized_code": "kor18",
+    "title": "Heung-min Son",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR19",
+    "normalized_code": "kor19",
+    "title": "Hee-chan Hwang",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "KOR20",
+    "normalized_code": "kor20",
+    "title": "Hyeon-Gyu Oh",
+    "section": "South Korea",
+    "country": "South Korea",
+    "type": "standard"
+  },
+  {
+    "code": "CZE1",
+    "normalized_code": "cze1",
+    "title": "Emblem",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "foil"
+  },
+  {
+    "code": "CZE2",
+    "normalized_code": "cze2",
+    "title": "Matej Kovar",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE3",
+    "normalized_code": "cze3",
+    "title": "Jindrich Stanek",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE4",
+    "normalized_code": "cze4",
+    "title": "Ladislav Krejci",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE5",
+    "normalized_code": "cze5",
+    "title": "Vladimir Coufal",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE6",
+    "normalized_code": "cze6",
+    "title": "Jaroslav Zeleny",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE7",
+    "normalized_code": "cze7",
+    "title": "Tomas Holes",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE8",
+    "normalized_code": "cze8",
+    "title": "David Zima",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE9",
+    "normalized_code": "cze9",
+    "title": "Michal Sadilek",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE10",
+    "normalized_code": "cze10",
+    "title": "Lukas Provod",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE11",
+    "normalized_code": "cze11",
+    "title": "Lukas Cerv",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE12",
+    "normalized_code": "cze12",
+    "title": "Tomas Soucek",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE13",
+    "normalized_code": "cze13",
+    "title": "Team Photo",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE14",
+    "normalized_code": "cze14",
+    "title": "Pavel Sulc",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE15",
+    "normalized_code": "cze15",
+    "title": "Matej Vydra",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE16",
+    "normalized_code": "cze16",
+    "title": "Vasil Kusej",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE17",
+    "normalized_code": "cze17",
+    "title": "Tomas Chory",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE18",
+    "normalized_code": "cze18",
+    "title": "Vacilav Cerny",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE19",
+    "normalized_code": "cze19",
+    "title": "Adam Hlozek",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CZE20",
+    "normalized_code": "cze20",
+    "title": "Patrik Schick",
+    "section": "Czechia",
+    "country": "Czechia",
+    "type": "standard"
+  },
+  {
+    "code": "CAN1",
+    "normalized_code": "can1",
+    "title": "Emblem",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "foil"
+  },
+  {
+    "code": "CAN2",
+    "normalized_code": "can2",
+    "title": "Dayne St.Clair",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN3",
+    "normalized_code": "can3",
+    "title": "Alphonso Davies",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN4",
+    "normalized_code": "can4",
+    "title": "Alistair Johnston",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN5",
+    "normalized_code": "can5",
+    "title": "Samuel Adekugbe",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN6",
+    "normalized_code": "can6",
+    "title": "Riche Larvea",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN7",
+    "normalized_code": "can7",
+    "title": "Derek Cornelius",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN8",
+    "normalized_code": "can8",
+    "title": "Moïse Bombito",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN9",
+    "normalized_code": "can9",
+    "title": "Kamal Miller",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN10",
+    "normalized_code": "can10",
+    "title": "Stephen Eustáquio",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN11",
+    "normalized_code": "can11",
+    "title": "Ismaël Koné",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN12",
+    "normalized_code": "can12",
+    "title": "Jonathan Osorio",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN13",
+    "normalized_code": "can13",
+    "title": "Team Photo",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN14",
+    "normalized_code": "can14",
+    "title": "Jacob Shaffelburg",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN15",
+    "normalized_code": "can15",
+    "title": "Mathieu Choinière",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN16",
+    "normalized_code": "can16",
+    "title": "Niko Sigur",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN17",
+    "normalized_code": "can17",
+    "title": "Tajon Buchanan",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN18",
+    "normalized_code": "can18",
+    "title": "Liam Millar",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN19",
+    "normalized_code": "can19",
+    "title": "Cyle Larin",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "CAN20",
+    "normalized_code": "can20",
+    "title": "Jonathan David",
+    "section": "Canada",
+    "country": "Canada",
+    "type": "standard"
+  },
+  {
+    "code": "BIH1",
+    "normalized_code": "bih1",
+    "title": "Emblem",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "foil"
+  },
+  {
+    "code": "BIH2",
+    "normalized_code": "bih2",
+    "title": "Nikola Vasilj",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH3",
+    "normalized_code": "bih3",
+    "title": "Amer Dedic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH4",
+    "normalized_code": "bih4",
+    "title": "Sead Kolasinac",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH5",
+    "normalized_code": "bih5",
+    "title": "Tarik Muharemovic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH6",
+    "normalized_code": "bih6",
+    "title": "Nihad Mujakic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH7",
+    "normalized_code": "bih7",
+    "title": "Nikola Katic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH8",
+    "normalized_code": "bih8",
+    "title": "Amir Hadziahmetovic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH9",
+    "normalized_code": "bih9",
+    "title": "Benjamin Tahirovic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH10",
+    "normalized_code": "bih10",
+    "title": "Armin Gigovic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH11",
+    "normalized_code": "bih11",
+    "title": "Ivan Sunjic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH12",
+    "normalized_code": "bih12",
+    "title": "Ivan Basic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH13",
+    "normalized_code": "bih13",
+    "title": "Team Photo",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH14",
+    "normalized_code": "bih14",
+    "title": "Dzenis Burnic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH15",
+    "normalized_code": "bih15",
+    "title": "Esmir Bajraktarevic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH16",
+    "normalized_code": "bih16",
+    "title": "Amar Memic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH17",
+    "normalized_code": "bih17",
+    "title": "Ermedin Demirovic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH18",
+    "normalized_code": "bih18",
+    "title": "Edin Dzeko",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH19",
+    "normalized_code": "bih19",
+    "title": "Samed Bazdar",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "BIH20",
+    "normalized_code": "bih20",
+    "title": "Haris Tabakovic",
+    "section": "Bosnia and Herzegovina",
+    "country": "Bosnia and Herzegovina",
+    "type": "standard"
+  },
+  {
+    "code": "QAT1",
+    "normalized_code": "qat1",
+    "title": "Emblem",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "foil"
+  },
+  {
+    "code": "QAT2",
+    "normalized_code": "qat2",
+    "title": "Meshaal Barsham",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT3",
+    "normalized_code": "qat3",
+    "title": "Sultan Albrake",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT4",
+    "normalized_code": "qat4",
+    "title": "Lucas Mendes",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT5",
+    "normalized_code": "qat5",
+    "title": "Homam Ahmed",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT6",
+    "normalized_code": "qat6",
+    "title": "Boualem Khoukhi",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT7",
+    "normalized_code": "qat7",
+    "title": "Pedro Miguel",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT8",
+    "normalized_code": "qat8",
+    "title": "Tarek Salman",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT9",
+    "normalized_code": "qat9",
+    "title": "Mohamed Al-Mannai",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT10",
+    "normalized_code": "qat10",
+    "title": "Karim Boudiaf",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT11",
+    "normalized_code": "qat11",
+    "title": "Assim Madibo",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT12",
+    "normalized_code": "qat12",
+    "title": "Ahmed Fatehi",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT13",
+    "normalized_code": "qat13",
+    "title": "Team Photo",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT14",
+    "normalized_code": "qat14",
+    "title": "Mohammed Waad",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT15",
+    "normalized_code": "qat15",
+    "title": "Abdulaziz Hatem",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT16",
+    "normalized_code": "qat16",
+    "title": "Hassan Al-Haydos",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT17",
+    "normalized_code": "qat17",
+    "title": "Edmilson Junior",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT18",
+    "normalized_code": "qat18",
+    "title": "Akram Hassan Afif",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT19",
+    "normalized_code": "qat19",
+    "title": "Ahmed Al Ganehi",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "QAT20",
+    "normalized_code": "qat20",
+    "title": "Almoez Ali",
+    "section": "Qatar",
+    "country": "Qatar",
+    "type": "standard"
+  },
+  {
+    "code": "SUI1",
+    "normalized_code": "sui1",
+    "title": "Emblem",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "foil"
+  },
+  {
+    "code": "SUI2",
+    "normalized_code": "sui2",
+    "title": "Gregor Kobel",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI3",
+    "normalized_code": "sui3",
+    "title": "Yvon Mvogo",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI4",
+    "normalized_code": "sui4",
+    "title": "Manuel Akanji",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI5",
+    "normalized_code": "sui5",
+    "title": "Ricardo Rodriguez",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI6",
+    "normalized_code": "sui6",
+    "title": "Nico Elvedi",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI7",
+    "normalized_code": "sui7",
+    "title": "Aurèle Amenda",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI8",
+    "normalized_code": "sui8",
+    "title": "Silvan Widmer",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI9",
+    "normalized_code": "sui9",
+    "title": "Granit Xhaka",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI10",
+    "normalized_code": "sui10",
+    "title": "Denis Zakaria",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI11",
+    "normalized_code": "sui11",
+    "title": "Remo Freuler",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI12",
+    "normalized_code": "sui12",
+    "title": "Fabian Rieder",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI13",
+    "normalized_code": "sui13",
+    "title": "Team Photo",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI14",
+    "normalized_code": "sui14",
+    "title": "Ardon Jashari",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI15",
+    "normalized_code": "sui15",
+    "title": "Johan Manzambi",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI16",
+    "normalized_code": "sui16",
+    "title": "Michel Aebischer",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI17",
+    "normalized_code": "sui17",
+    "title": "Breel Embolo",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI18",
+    "normalized_code": "sui18",
+    "title": "Ruben Vargas",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI19",
+    "normalized_code": "sui19",
+    "title": "Dan Ndoye",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "SUI20",
+    "normalized_code": "sui20",
+    "title": "Zeki Amdouni",
+    "section": "Switzerland",
+    "country": "Switzerland",
+    "type": "standard"
+  },
+  {
+    "code": "BRA1",
+    "normalized_code": "bra1",
+    "title": "Emblem",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "foil"
+  },
+  {
+    "code": "BRA2",
+    "normalized_code": "bra2",
+    "title": "Alisson",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA3",
+    "normalized_code": "bra3",
+    "title": "Bento",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA4",
+    "normalized_code": "bra4",
+    "title": "Marquinhos",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA5",
+    "normalized_code": "bra5",
+    "title": "Éder Militão",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA6",
+    "normalized_code": "bra6",
+    "title": "Gabriel Magalhães",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA7",
+    "normalized_code": "bra7",
+    "title": "Danilo",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA8",
+    "normalized_code": "bra8",
+    "title": "Wesley",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA9",
+    "normalized_code": "bra9",
+    "title": "Lucas Paquetá",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA10",
+    "normalized_code": "bra10",
+    "title": "Casemiro",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA11",
+    "normalized_code": "bra11",
+    "title": "Bruno Guimarães",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA12",
+    "normalized_code": "bra12",
+    "title": "Luiz Henrique",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA13",
+    "normalized_code": "bra13",
+    "title": "Team Photo",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA14",
+    "normalized_code": "bra14",
+    "title": "Vinicius Júnior",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA15",
+    "normalized_code": "bra15",
+    "title": "Rodrygo",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA16",
+    "normalized_code": "bra16",
+    "title": "João Pedro",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA17",
+    "normalized_code": "bra17",
+    "title": "Matheus Cunha",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA18",
+    "normalized_code": "bra18",
+    "title": "Gabriel Martinelli",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA19",
+    "normalized_code": "bra19",
+    "title": "Raphinha",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "BRA20",
+    "normalized_code": "bra20",
+    "title": "Estévão",
+    "section": "Brazil",
+    "country": "Brazil",
+    "type": "standard"
+  },
+  {
+    "code": "MAR1",
+    "normalized_code": "mar1",
+    "title": "Emblem",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "foil"
+  },
+  {
+    "code": "MAR2",
+    "normalized_code": "mar2",
+    "title": "Yassine Bounou",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR3",
+    "normalized_code": "mar3",
+    "title": "Munir El Kajoui",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR4",
+    "normalized_code": "mar4",
+    "title": "Achraf Hakimi",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR5",
+    "normalized_code": "mar5",
+    "title": "Noussair Mazraoui",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR6",
+    "normalized_code": "mar6",
+    "title": "Nayef Aguerd",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR7",
+    "normalized_code": "mar7",
+    "title": "Roman Saiss",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR8",
+    "normalized_code": "mar8",
+    "title": "Jawad El Yamio",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR9",
+    "normalized_code": "mar9",
+    "title": "Adam Masina",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR10",
+    "normalized_code": "mar10",
+    "title": "Sofyan Amrabat",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR11",
+    "normalized_code": "mar11",
+    "title": "Azzedine Ounahi",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR12",
+    "normalized_code": "mar12",
+    "title": "Eliesse Ben Seghir",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR13",
+    "normalized_code": "mar13",
+    "title": "Team Photo",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR14",
+    "normalized_code": "mar14",
+    "title": "Bilal El Khannouss",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR15",
+    "normalized_code": "mar15",
+    "title": "Ismael Saibari",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR16",
+    "normalized_code": "mar16",
+    "title": "Youssef En-Nesyri",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR17",
+    "normalized_code": "mar17",
+    "title": "Abde Ezzalzouli",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR18",
+    "normalized_code": "mar18",
+    "title": "Soufiane Rahimi",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR19",
+    "normalized_code": "mar19",
+    "title": "Brahim Diaz",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "MAR20",
+    "normalized_code": "mar20",
+    "title": "Ayoub El Kaabi",
+    "section": "Morocco",
+    "country": "Morocco",
+    "type": "standard"
+  },
+  {
+    "code": "HAI1",
+    "normalized_code": "hai1",
+    "title": "Emblem",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "foil"
+  },
+  {
+    "code": "HAI2",
+    "normalized_code": "hai2",
+    "title": "Johny Placide",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI3",
+    "normalized_code": "hai3",
+    "title": "Carlens Arcus",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI4",
+    "normalized_code": "hai4",
+    "title": "Martin Expérience",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI5",
+    "normalized_code": "hai5",
+    "title": "Jean-Kevin Duverne",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI6",
+    "normalized_code": "hai6",
+    "title": "Ricardo Adé",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI7",
+    "normalized_code": "hai7",
+    "title": "Duke Lacroix",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI8",
+    "normalized_code": "hai8",
+    "title": "Garven Metusala",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI9",
+    "normalized_code": "hai9",
+    "title": "Hannes Delcroix",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI10",
+    "normalized_code": "hai10",
+    "title": "Leverton Pierre",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI11",
+    "normalized_code": "hai11",
+    "title": "Danley Jean Jacques",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI12",
+    "normalized_code": "hai12",
+    "title": "Jean-Ricner Bellegarde",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI13",
+    "normalized_code": "hai13",
+    "title": "Team Photo",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI14",
+    "normalized_code": "hai14",
+    "title": "Christopher Attys",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI15",
+    "normalized_code": "hai15",
+    "title": "Derrick Etienne Jr",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI16",
+    "normalized_code": "hai16",
+    "title": "Josue Casimir",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI17",
+    "normalized_code": "hai17",
+    "title": "Ruben Providence",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI18",
+    "normalized_code": "hai18",
+    "title": "Duckens Nazon",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI19",
+    "normalized_code": "hai19",
+    "title": "Louicius Deedson",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "HAI20",
+    "normalized_code": "hai20",
+    "title": "Frantzdy Pierrot",
+    "section": "Haiti",
+    "country": "Haiti",
+    "type": "standard"
+  },
+  {
+    "code": "SCO1",
+    "normalized_code": "sco1",
+    "title": "Emblem",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "foil"
+  },
+  {
+    "code": "SCO2",
+    "normalized_code": "sco2",
+    "title": "Angus Gunn",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO3",
+    "normalized_code": "sco3",
+    "title": "Jack Hendry",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO4",
+    "normalized_code": "sco4",
+    "title": "Kieran Tierney",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO5",
+    "normalized_code": "sco5",
+    "title": "Aaron Hickey",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO6",
+    "normalized_code": "sco6",
+    "title": "Andrew Robertson",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO7",
+    "normalized_code": "sco7",
+    "title": "Scott McKenna",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO8",
+    "normalized_code": "sco8",
+    "title": "John Souttar",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO9",
+    "normalized_code": "sco9",
+    "title": "Anthony Ralston",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO10",
+    "normalized_code": "sco10",
+    "title": "Grant Hanley",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO11",
+    "normalized_code": "sco11",
+    "title": "Scott McTominay",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO12",
+    "normalized_code": "sco12",
+    "title": "Billy Gilmour",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO13",
+    "normalized_code": "sco13",
+    "title": "Team Photo",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO14",
+    "normalized_code": "sco14",
+    "title": "Lewis Ferguson",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO15",
+    "normalized_code": "sco15",
+    "title": "Ryan Christie",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO16",
+    "normalized_code": "sco16",
+    "title": "Kenny McLean",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO17",
+    "normalized_code": "sco17",
+    "title": "John McGinn",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO18",
+    "normalized_code": "sco18",
+    "title": "Lyndon Dykes",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO19",
+    "normalized_code": "sco19",
+    "title": "Che Adams",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "SCO20",
+    "normalized_code": "sco20",
+    "title": "Ben Gannon-Doak",
+    "section": "Scotland",
+    "country": "Scotland",
+    "type": "standard"
+  },
+  {
+    "code": "USA1",
+    "normalized_code": "usa1",
+    "title": "Emblem",
+    "section": "USA",
+    "country": "USA",
+    "type": "foil"
+  },
+  {
+    "code": "USA2",
+    "normalized_code": "usa2",
+    "title": "Math Freese",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA3",
+    "normalized_code": "usa3",
+    "title": "Chris Richards",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA4",
+    "normalized_code": "usa4",
+    "title": "Tim Ream",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA5",
+    "normalized_code": "usa5",
+    "title": "Mark McKenzie",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA6",
+    "normalized_code": "usa6",
+    "title": "Alex Freeman",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA7",
+    "normalized_code": "usa7",
+    "title": "Antonee Robinson",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA8",
+    "normalized_code": "usa8",
+    "title": "Tyler Adams",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA9",
+    "normalized_code": "usa9",
+    "title": "Tanner Tessmann",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA10",
+    "normalized_code": "usa10",
+    "title": "Weston McKenny",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA11",
+    "normalized_code": "usa11",
+    "title": "Christian Roldan",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA12",
+    "normalized_code": "usa12",
+    "title": "Timothy Weah",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA13",
+    "normalized_code": "usa13",
+    "title": "Team Photo",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA14",
+    "normalized_code": "usa14",
+    "title": "Diego Luna",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA15",
+    "normalized_code": "usa15",
+    "title": "Malim Tillman",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA16",
+    "normalized_code": "usa16",
+    "title": "Christian Pulisic",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA17",
+    "normalized_code": "usa17",
+    "title": "Brenden Aaronson",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA18",
+    "normalized_code": "usa18",
+    "title": "Ricardo Pepi",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA19",
+    "normalized_code": "usa19",
+    "title": "Haji Wright",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "USA20",
+    "normalized_code": "usa20",
+    "title": "Folarin Balogun",
+    "section": "USA",
+    "country": "USA",
+    "type": "standard"
+  },
+  {
+    "code": "PAR1",
+    "normalized_code": "par1",
+    "title": "Emblem",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "foil"
+  },
+  {
+    "code": "PAR2",
+    "normalized_code": "par2",
+    "title": "Roberto Fernandez",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR3",
+    "normalized_code": "par3",
+    "title": "Orlando Gill",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR4",
+    "normalized_code": "par4",
+    "title": "Gustavo Gomez",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR5",
+    "normalized_code": "par5",
+    "title": "Fabián Balbuena",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR6",
+    "normalized_code": "par6",
+    "title": "Juan José Cáceres",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR7",
+    "normalized_code": "par7",
+    "title": "Omar Alderete",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR8",
+    "normalized_code": "par8",
+    "title": "Junior Alonso",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR9",
+    "normalized_code": "par9",
+    "title": "Mathías Villasanti",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR10",
+    "normalized_code": "par10",
+    "title": "Diego Gomez",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR11",
+    "normalized_code": "par11",
+    "title": "Damián Bobadilla",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR12",
+    "normalized_code": "par12",
+    "title": "Andres Cubas",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR13",
+    "normalized_code": "par13",
+    "title": "Team Photo",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR14",
+    "normalized_code": "par14",
+    "title": "Matias Galarza Fonda",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR15",
+    "normalized_code": "par15",
+    "title": "Julio Enciso",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR16",
+    "normalized_code": "par16",
+    "title": "Alejandro Romero Gamarra",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR17",
+    "normalized_code": "par17",
+    "title": "Miguel Almirón",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR18",
+    "normalized_code": "par18",
+    "title": "Ramon Sosa",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR19",
+    "normalized_code": "par19",
+    "title": "Angel Romero",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "PAR20",
+    "normalized_code": "par20",
+    "title": "Antonio Sanabria",
+    "section": "Paraguay",
+    "country": "Paraguay",
+    "type": "standard"
+  },
+  {
+    "code": "AUS1",
+    "normalized_code": "aus1",
+    "title": "Emblem",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "foil"
+  },
+  {
+    "code": "AUS2",
+    "normalized_code": "aus2",
+    "title": "Mathew Ryan",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS3",
+    "normalized_code": "aus3",
+    "title": "Joe Gauci",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS4",
+    "normalized_code": "aus4",
+    "title": "Harry Souttar",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS5",
+    "normalized_code": "aus5",
+    "title": "Alessandro Circati",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS6",
+    "normalized_code": "aus6",
+    "title": "Jordan Bos",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS7",
+    "normalized_code": "aus7",
+    "title": "Aziz Behich",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS8",
+    "normalized_code": "aus8",
+    "title": "Cameron Burgess",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS9",
+    "normalized_code": "aus9",
+    "title": "Lewis Miller",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS10",
+    "normalized_code": "aus10",
+    "title": "Milos Degenek",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS11",
+    "normalized_code": "aus11",
+    "title": "Jackson Irvine",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS12",
+    "normalized_code": "aus12",
+    "title": "Riley McGree",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS13",
+    "normalized_code": "aus13",
+    "title": "Team Photo",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS14",
+    "normalized_code": "aus14",
+    "title": "Aiden O&#039;Neill",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS15",
+    "normalized_code": "aus15",
+    "title": "Connor Metcalfe",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS16",
+    "normalized_code": "aus16",
+    "title": "Patrick Yazbek",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS17",
+    "normalized_code": "aus17",
+    "title": "Craig Goodwin",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS18",
+    "normalized_code": "aus18",
+    "title": "Kusini Vengi",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS19",
+    "normalized_code": "aus19",
+    "title": "Nestory Irankunda",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "AUS20",
+    "normalized_code": "aus20",
+    "title": "Mohamed Touré",
+    "section": "Australia",
+    "country": "Australia",
+    "type": "standard"
+  },
+  {
+    "code": "TUR1",
+    "normalized_code": "tur1",
+    "title": "Emblem",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "foil"
+  },
+  {
+    "code": "TUR2",
+    "normalized_code": "tur2",
+    "title": "Ugurcan Cakir",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR3",
+    "normalized_code": "tur3",
+    "title": "Mert Muldur",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR4",
+    "normalized_code": "tur4",
+    "title": "Zeki Celik",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR5",
+    "normalized_code": "tur5",
+    "title": "Abdulkerim Bardakci",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR6",
+    "normalized_code": "tur6",
+    "title": "Caglar Soyunku",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR7",
+    "normalized_code": "tur7",
+    "title": "Merih Demiral",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR8",
+    "normalized_code": "tur8",
+    "title": "Ferdi Kadioglu",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR9",
+    "normalized_code": "tur9",
+    "title": "Kaan Ayhan",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR10",
+    "normalized_code": "tur10",
+    "title": "Ismail Yuksek",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR11",
+    "normalized_code": "tur11",
+    "title": "Hakan Calhanoglu",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR12",
+    "normalized_code": "tur12",
+    "title": "Orkun Kokcu",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR13",
+    "normalized_code": "tur13",
+    "title": "Team Photo",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR14",
+    "normalized_code": "tur14",
+    "title": "Arda Guler",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR15",
+    "normalized_code": "tur15",
+    "title": "Irfan Can Kahvecu",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR16",
+    "normalized_code": "tur16",
+    "title": "Yunus Akgun",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR17",
+    "normalized_code": "tur17",
+    "title": "Can Uzun",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR18",
+    "normalized_code": "tur18",
+    "title": "Baris Alper Yilmaz",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR19",
+    "normalized_code": "tur19",
+    "title": "Kerem Akturkoglu",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "TUR20",
+    "normalized_code": "tur20",
+    "title": "Kenan Yildiz",
+    "section": "Türkiye",
+    "country": "Türkiye",
+    "type": "standard"
+  },
+  {
+    "code": "GER1",
+    "normalized_code": "ger1",
+    "title": "Emblem",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "foil"
+  },
+  {
+    "code": "GER2",
+    "normalized_code": "ger2",
+    "title": "Marc-André ter Stegen",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER3",
+    "normalized_code": "ger3",
+    "title": "Jonathan Tah",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER4",
+    "normalized_code": "ger4",
+    "title": "David Raum",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER5",
+    "normalized_code": "ger5",
+    "title": "Nico Schlotterbeck",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER6",
+    "normalized_code": "ger6",
+    "title": "Antonio Rüdiger",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER7",
+    "normalized_code": "ger7",
+    "title": "Waldemar Anton",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER8",
+    "normalized_code": "ger8",
+    "title": "Ridle Baku",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER9",
+    "normalized_code": "ger9",
+    "title": "Maximilian Mittelstadt",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER10",
+    "normalized_code": "ger10",
+    "title": "Joshua Kimmich",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER11",
+    "normalized_code": "ger11",
+    "title": "Florian Wirtz",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER12",
+    "normalized_code": "ger12",
+    "title": "Felix Nmecha",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER13",
+    "normalized_code": "ger13",
+    "title": "Team Photo",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER14",
+    "normalized_code": "ger14",
+    "title": "Leon Goretzka",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER15",
+    "normalized_code": "ger15",
+    "title": "Jamal Musiala",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER16",
+    "normalized_code": "ger16",
+    "title": "Serge Gnabry",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER17",
+    "normalized_code": "ger17",
+    "title": "Kai Havertz",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER18",
+    "normalized_code": "ger18",
+    "title": "Leroy Sane",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER19",
+    "normalized_code": "ger19",
+    "title": "Karim Adeyemi",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "GER20",
+    "normalized_code": "ger20",
+    "title": "Nick Woltemade",
+    "section": "Germany",
+    "country": "Germany",
+    "type": "standard"
+  },
+  {
+    "code": "CUW1",
+    "normalized_code": "cuw1",
+    "title": "Emblem",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "foil"
+  },
+  {
+    "code": "CUW2",
+    "normalized_code": "cuw2",
+    "title": "Eloy Room",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW3",
+    "normalized_code": "cuw3",
+    "title": "Armando Obispo",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW4",
+    "normalized_code": "cuw4",
+    "title": "Sherel Floranus",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW5",
+    "normalized_code": "cuw5",
+    "title": "Jurien Gaari",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW6",
+    "normalized_code": "cuw6",
+    "title": "Joshua Brenet",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW7",
+    "normalized_code": "cuw7",
+    "title": "Roshon Van Eijma",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW8",
+    "normalized_code": "cuw8",
+    "title": "Shurandy Sambo",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW9",
+    "normalized_code": "cuw9",
+    "title": "Livano Comenencia",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW10",
+    "normalized_code": "cuw10",
+    "title": "Godfried Roemeratoe",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW11",
+    "normalized_code": "cuw11",
+    "title": "Juninho Bacuna",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW12",
+    "normalized_code": "cuw12",
+    "title": "Leandro Bacuna",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW13",
+    "normalized_code": "cuw13",
+    "title": "Team Photo",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW14",
+    "normalized_code": "cuw14",
+    "title": "Tahith Chong",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW15",
+    "normalized_code": "cuw15",
+    "title": "Kenji Gorre",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW16",
+    "normalized_code": "cuw16",
+    "title": "Jearl Margaritha",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW17",
+    "normalized_code": "cuw17",
+    "title": "Jurgen Locadia",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW18",
+    "normalized_code": "cuw18",
+    "title": "Jeremy Antonisse",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW19",
+    "normalized_code": "cuw19",
+    "title": "Gervane Kastaneer",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CUW20",
+    "normalized_code": "cuw20",
+    "title": "Sontje Hansen",
+    "section": "Curaçao",
+    "country": "Curaçao",
+    "type": "standard"
+  },
+  {
+    "code": "CIV1",
+    "normalized_code": "civ1",
+    "title": "Emblem",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "foil"
+  },
+  {
+    "code": "CIV2",
+    "normalized_code": "civ2",
+    "title": "Yahia Fofana",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV3",
+    "normalized_code": "civ3",
+    "title": "Ghislain Konan",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV4",
+    "normalized_code": "civ4",
+    "title": "Wilfried Singo",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV5",
+    "normalized_code": "civ5",
+    "title": "Odilon Kossounou",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV6",
+    "normalized_code": "civ6",
+    "title": "Evan Ndicka",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV7",
+    "normalized_code": "civ7",
+    "title": "Willy Boly",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV8",
+    "normalized_code": "civ8",
+    "title": "Emmanuel Agbadou",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV9",
+    "normalized_code": "civ9",
+    "title": "Ousmane Diomande",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV10",
+    "normalized_code": "civ10",
+    "title": "Franck Kessie",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV11",
+    "normalized_code": "civ11",
+    "title": "Seko Fofana",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV12",
+    "normalized_code": "civ12",
+    "title": "Ibrahim Sangare",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV13",
+    "normalized_code": "civ13",
+    "title": "Team Photo",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV14",
+    "normalized_code": "civ14",
+    "title": "Jean-Philippe Gbamin",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV15",
+    "normalized_code": "civ15",
+    "title": "Amad Diallo",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV16",
+    "normalized_code": "civ16",
+    "title": "Sébastien Haller",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV17",
+    "normalized_code": "civ17",
+    "title": "Simon Adingra",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV18",
+    "normalized_code": "civ18",
+    "title": "Yan Diomande",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV19",
+    "normalized_code": "civ19",
+    "title": "Evann Guessand",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "CIV20",
+    "normalized_code": "civ20",
+    "title": "Oumar Diakite",
+    "section": "Ivory Coast",
+    "country": "Ivory Coast",
+    "type": "standard"
+  },
+  {
+    "code": "ECU1",
+    "normalized_code": "ecu1",
+    "title": "Emblem",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "foil"
+  },
+  {
+    "code": "ECU2",
+    "normalized_code": "ecu2",
+    "title": "Hernán Galíndez",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU3",
+    "normalized_code": "ecu3",
+    "title": "Gonzalo Valle",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU4",
+    "normalized_code": "ecu4",
+    "title": "Piero Hincapié",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU5",
+    "normalized_code": "ecu5",
+    "title": "Pervis Estupiñán",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU6",
+    "normalized_code": "ecu6",
+    "title": "Willian Pacho",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU7",
+    "normalized_code": "ecu7",
+    "title": "Ángelo Preciado",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU8",
+    "normalized_code": "ecu8",
+    "title": "Joel Ordóñez",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU9",
+    "normalized_code": "ecu9",
+    "title": "Moises Caicedo",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU10",
+    "normalized_code": "ecu10",
+    "title": "Alan Franco",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU11",
+    "normalized_code": "ecu11",
+    "title": "Kendry Paez",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU12",
+    "normalized_code": "ecu12",
+    "title": "Pedro Vite",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU13",
+    "normalized_code": "ecu13",
+    "title": "Team Photo",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU14",
+    "normalized_code": "ecu14",
+    "title": "John Veboah",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU15",
+    "normalized_code": "ecu15",
+    "title": "Leonardo Campana",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU16",
+    "normalized_code": "ecu16",
+    "title": "Gonzalo Plata",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU17",
+    "normalized_code": "ecu17",
+    "title": "Nilson Angulo",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU18",
+    "normalized_code": "ecu18",
+    "title": "Alan Minda",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU19",
+    "normalized_code": "ecu19",
+    "title": "Kevin Rodriguez",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "ECU20",
+    "normalized_code": "ecu20",
+    "title": "Enner Valencia",
+    "section": "Ecuador",
+    "country": "Ecuador",
+    "type": "standard"
+  },
+  {
+    "code": "NED1",
+    "normalized_code": "ned1",
+    "title": "Emblem",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "foil"
+  },
+  {
+    "code": "NED2",
+    "normalized_code": "ned2",
+    "title": "Bart Verbruggen",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED3",
+    "normalized_code": "ned3",
+    "title": "Virgil Van Dijk",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED4",
+    "normalized_code": "ned4",
+    "title": "Micky van de Ven",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED5",
+    "normalized_code": "ned5",
+    "title": "Jurien Timber",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED6",
+    "normalized_code": "ned6",
+    "title": "Denzel Dumfries",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED7",
+    "normalized_code": "ned7",
+    "title": "Nathan Aké",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED8",
+    "normalized_code": "ned8",
+    "title": "Jereme Frimpong",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED9",
+    "normalized_code": "ned9",
+    "title": "Jan Paul van Hecke",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED10",
+    "normalized_code": "ned10",
+    "title": "Tijjani Reijnders",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED11",
+    "normalized_code": "ned11",
+    "title": "Ryan Gravenberch",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED12",
+    "normalized_code": "ned12",
+    "title": "Teun Koopmeiners",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED13",
+    "normalized_code": "ned13",
+    "title": "Team Photo",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED14",
+    "normalized_code": "ned14",
+    "title": "Frenkie de Jong",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED15",
+    "normalized_code": "ned15",
+    "title": "Xavi Simons",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED16",
+    "normalized_code": "ned16",
+    "title": "Justin Kluivert",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED17",
+    "normalized_code": "ned17",
+    "title": "Memphis Depay",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED18",
+    "normalized_code": "ned18",
+    "title": "Donyell Malen",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED19",
+    "normalized_code": "ned19",
+    "title": "Wout Weghorst",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "NED20",
+    "normalized_code": "ned20",
+    "title": "Cody Gakpo",
+    "section": "Netherlands",
+    "country": "Netherlands",
+    "type": "standard"
+  },
+  {
+    "code": "JPN1",
+    "normalized_code": "jpn1",
+    "title": "Emblem",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "foil"
+  },
+  {
+    "code": "JPN2",
+    "normalized_code": "jpn2",
+    "title": "Zion Suzuki",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN3",
+    "normalized_code": "jpn3",
+    "title": "Henry Heroki Mochizuki",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN4",
+    "normalized_code": "jpn4",
+    "title": "Ayumu Seko",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN5",
+    "normalized_code": "jpn5",
+    "title": "Junnosuke Suzuki",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN6",
+    "normalized_code": "jpn6",
+    "title": "Shogo Taniguchi",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN7",
+    "normalized_code": "jpn7",
+    "title": "Tsuyoshi Watanabe",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN8",
+    "normalized_code": "jpn8",
+    "title": "Kaishu Sano",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN9",
+    "normalized_code": "jpn9",
+    "title": "Yuki Soma",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN10",
+    "normalized_code": "jpn10",
+    "title": "Ao Tanaka",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN11",
+    "normalized_code": "jpn11",
+    "title": "Daichi Kamada",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN12",
+    "normalized_code": "jpn12",
+    "title": "Takefusa Kubo",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN13",
+    "normalized_code": "jpn13",
+    "title": "Team Photo",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN14",
+    "normalized_code": "jpn14",
+    "title": "Ritsu Doan",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN15",
+    "normalized_code": "jpn15",
+    "title": "Keito Nakamura",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN16",
+    "normalized_code": "jpn16",
+    "title": "Takumi Minamino",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN17",
+    "normalized_code": "jpn17",
+    "title": "Shuto Machino",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN18",
+    "normalized_code": "jpn18",
+    "title": "Junya Ito",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN19",
+    "normalized_code": "jpn19",
+    "title": "Koki Ogawa",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "JPN20",
+    "normalized_code": "jpn20",
+    "title": "Ayase Ueda",
+    "section": "Japan",
+    "country": "Japan",
+    "type": "standard"
+  },
+  {
+    "code": "SWE1",
+    "normalized_code": "swe1",
+    "title": "Emblem",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "foil"
+  },
+  {
+    "code": "SWE2",
+    "normalized_code": "swe2",
+    "title": "Victor Johansson",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE3",
+    "normalized_code": "swe3",
+    "title": "Isak Hien",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE4",
+    "normalized_code": "swe4",
+    "title": "Gabriel Gudmundsson",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE5",
+    "normalized_code": "swe5",
+    "title": "Emil Holm",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE6",
+    "normalized_code": "swe6",
+    "title": "Victor Nilsson Lindelöf",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE7",
+    "normalized_code": "swe7",
+    "title": "Gustaf Lagerbielke",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE8",
+    "normalized_code": "swe8",
+    "title": "Lucas Bergvall",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE9",
+    "normalized_code": "swe9",
+    "title": "Hugo Larsson",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE10",
+    "normalized_code": "swe10",
+    "title": "Jesper Karlström",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE11",
+    "normalized_code": "swe11",
+    "title": "Yasin Ayari",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE12",
+    "normalized_code": "swe12",
+    "title": "Mattias Svanberg",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE13",
+    "normalized_code": "swe13",
+    "title": "Team Photo",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE14",
+    "normalized_code": "swe14",
+    "title": "Daniel Svensson",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE15",
+    "normalized_code": "swe15",
+    "title": "Ken Sema",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE16",
+    "normalized_code": "swe16",
+    "title": "Roony Bardghji",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE17",
+    "normalized_code": "swe17",
+    "title": "Dejan Kulusevski",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE18",
+    "normalized_code": "swe18",
+    "title": "Anthony Elanga",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE19",
+    "normalized_code": "swe19",
+    "title": "Alexander Isak",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "SWE20",
+    "normalized_code": "swe20",
+    "title": "Viktor Gyökeres",
+    "section": "Sweden",
+    "country": "Sweden",
+    "type": "standard"
+  },
+  {
+    "code": "TUN1",
+    "normalized_code": "tun1",
+    "title": "Emblem",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "foil"
+  },
+  {
+    "code": "TUN2",
+    "normalized_code": "tun2",
+    "title": "Bechir Ben Said",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN3",
+    "normalized_code": "tun3",
+    "title": "Aymen Dahmen",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN4",
+    "normalized_code": "tun4",
+    "title": "Van Valery",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN5",
+    "normalized_code": "tun5",
+    "title": "Montassar Talbi",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN6",
+    "normalized_code": "tun6",
+    "title": "Yassine Meriah",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN7",
+    "normalized_code": "tun7",
+    "title": "Ali Abdi",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN8",
+    "normalized_code": "tun8",
+    "title": "Dylan Bronn",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN9",
+    "normalized_code": "tun9",
+    "title": "Ellyes Skhiri",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN10",
+    "normalized_code": "tun10",
+    "title": "Aissa Laidouni",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN11",
+    "normalized_code": "tun11",
+    "title": "Ferjani Sassi",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN12",
+    "normalized_code": "tun12",
+    "title": "Mohamed Ali Ben Romdhane",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN13",
+    "normalized_code": "tun13",
+    "title": "Team Photo",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN14",
+    "normalized_code": "tun14",
+    "title": "Hannibal Mejbri",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN15",
+    "normalized_code": "tun15",
+    "title": "Elias Achouri",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN16",
+    "normalized_code": "tun16",
+    "title": "Elias Saad",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN17",
+    "normalized_code": "tun17",
+    "title": "Hazem Mastouri",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN18",
+    "normalized_code": "tun18",
+    "title": "Ismael Gharbi",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN19",
+    "normalized_code": "tun19",
+    "title": "Sayfallah Ltaief",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "TUN20",
+    "normalized_code": "tun20",
+    "title": "Naim Sliti",
+    "section": "Tunisia",
+    "country": "Tunisia",
+    "type": "standard"
+  },
+  {
+    "code": "BEL1",
+    "normalized_code": "bel1",
+    "title": "Emblem",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "foil"
+  },
+  {
+    "code": "BEL2",
+    "normalized_code": "bel2",
+    "title": "Thibaut Courtois",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL3",
+    "normalized_code": "bel3",
+    "title": "Arthur Theate",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL4",
+    "normalized_code": "bel4",
+    "title": "Timothy Castagne",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL5",
+    "normalized_code": "bel5",
+    "title": "Zeno Debast",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL6",
+    "normalized_code": "bel6",
+    "title": "Brandon Mechele",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL7",
+    "normalized_code": "bel7",
+    "title": "Maxim De Cuyper",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL8",
+    "normalized_code": "bel8",
+    "title": "Thomas Meunier",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL9",
+    "normalized_code": "bel9",
+    "title": "Youri Tielemans",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL10",
+    "normalized_code": "bel10",
+    "title": "Amadou Onana",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL11",
+    "normalized_code": "bel11",
+    "title": "Nicolas Raskin",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL12",
+    "normalized_code": "bel12",
+    "title": "Alexis Saelemaekers",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL13",
+    "normalized_code": "bel13",
+    "title": "Team Photo",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL14",
+    "normalized_code": "bel14",
+    "title": "Hans Vanaken",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL15",
+    "normalized_code": "bel15",
+    "title": "Kevin De Bruyne",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL16",
+    "normalized_code": "bel16",
+    "title": "Jérémy Doku",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL17",
+    "normalized_code": "bel17",
+    "title": "Charles De Ketelaere",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL18",
+    "normalized_code": "bel18",
+    "title": "Leandro Trossard",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL19",
+    "normalized_code": "bel19",
+    "title": "Loïs Openda",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "BEL20",
+    "normalized_code": "bel20",
+    "title": "Romelu Lukaku",
+    "section": "Belgium",
+    "country": "Belgium",
+    "type": "standard"
+  },
+  {
+    "code": "EGY1",
+    "normalized_code": "egy1",
+    "title": "Emblem",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "foil"
+  },
+  {
+    "code": "EGY2",
+    "normalized_code": "egy2",
+    "title": "Mohamed El Shenawy",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY3",
+    "normalized_code": "egy3",
+    "title": "Mohamed Hany",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY4",
+    "normalized_code": "egy4",
+    "title": "Mohamed Hamdy",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY5",
+    "normalized_code": "egy5",
+    "title": "Yasser Ibrahim",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY6",
+    "normalized_code": "egy6",
+    "title": "Khaled Sobhi",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY7",
+    "normalized_code": "egy7",
+    "title": "Ramy Rabia",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY8",
+    "normalized_code": "egy8",
+    "title": "Hossam Abdelmaguid",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY9",
+    "normalized_code": "egy9",
+    "title": "Ahmed Fatouh",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY10",
+    "normalized_code": "egy10",
+    "title": "Marwan Attia",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY11",
+    "normalized_code": "egy11",
+    "title": "Zizo",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY12",
+    "normalized_code": "egy12",
+    "title": "Hamdy Fathy",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY13",
+    "normalized_code": "egy13",
+    "title": "Team Photo",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY14",
+    "normalized_code": "egy14",
+    "title": "Mohamed Lasheen",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY15",
+    "normalized_code": "egy15",
+    "title": "Emam Ashour",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY16",
+    "normalized_code": "egy16",
+    "title": "Osama Faisal",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY17",
+    "normalized_code": "egy17",
+    "title": "Mohamed Salah",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY18",
+    "normalized_code": "egy18",
+    "title": "Mostafa Mohamed",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY19",
+    "normalized_code": "egy19",
+    "title": "Trezeguet",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "EGY20",
+    "normalized_code": "egy20",
+    "title": "Omar Marsmoush",
+    "section": "Egypt",
+    "country": "Egypt",
+    "type": "standard"
+  },
+  {
+    "code": "IRN1",
+    "normalized_code": "irn1",
+    "title": "Emblem",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "foil"
+  },
+  {
+    "code": "IRN2",
+    "normalized_code": "irn2",
+    "title": "Alirez Beiranvand",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN3",
+    "normalized_code": "irn3",
+    "title": "Morteza Pouraliganji",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN4",
+    "normalized_code": "irn4",
+    "title": "Ehsan Hajsafi",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN5",
+    "normalized_code": "irn5",
+    "title": "Milad Mohammadi",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN6",
+    "normalized_code": "irn6",
+    "title": "Shojae Khalilzadeh",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN7",
+    "normalized_code": "irn7",
+    "title": "Ramin Rezaeian",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN8",
+    "normalized_code": "irn8",
+    "title": "Hossein Kanaani",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN9",
+    "normalized_code": "irn9",
+    "title": "Sadegh Moharrami",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN10",
+    "normalized_code": "irn10",
+    "title": "Saleh Hardani",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN11",
+    "normalized_code": "irn11",
+    "title": "Saeed Ezatolahi",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN12",
+    "normalized_code": "irn12",
+    "title": "Saman Ghoddos",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN13",
+    "normalized_code": "irn13",
+    "title": "Team Photo",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN14",
+    "normalized_code": "irn14",
+    "title": "Omid Noorafkan",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN15",
+    "normalized_code": "irn15",
+    "title": "Roozbeh Cheshmi",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN16",
+    "normalized_code": "irn16",
+    "title": "Mohammad Mohebi",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN17",
+    "normalized_code": "irn17",
+    "title": "Sardar Azmoun",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN18",
+    "normalized_code": "irn18",
+    "title": "Mehdi Taremi",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN19",
+    "normalized_code": "irn19",
+    "title": "Alireza Jahanbakhsh",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "IRN20",
+    "normalized_code": "irn20",
+    "title": "Ali Gholizadeh",
+    "section": "Iran",
+    "country": "Iran",
+    "type": "standard"
+  },
+  {
+    "code": "NZL1",
+    "normalized_code": "nzl1",
+    "title": "Emblem",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "foil"
+  },
+  {
+    "code": "NZL2",
+    "normalized_code": "nzl2",
+    "title": "Max Crocombe Payne",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL3",
+    "normalized_code": "nzl3",
+    "title": "Alex Paulsen",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL4",
+    "normalized_code": "nzl4",
+    "title": "Michael Boxall",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL5",
+    "normalized_code": "nzl5",
+    "title": "Liberato Cacace",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL6",
+    "normalized_code": "nzl6",
+    "title": "Tim Payne",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL7",
+    "normalized_code": "nzl7",
+    "title": "Tyler Bindon",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL8",
+    "normalized_code": "nzl8",
+    "title": "Francis de Vries",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL9",
+    "normalized_code": "nzl9",
+    "title": "Finn Surman",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL10",
+    "normalized_code": "nzl10",
+    "title": "Joe Bell",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL11",
+    "normalized_code": "nzl11",
+    "title": "Sarpreet Singh",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL12",
+    "normalized_code": "nzl12",
+    "title": "Ryan Thomas",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL13",
+    "normalized_code": "nzl13",
+    "title": "Team Photo",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL14",
+    "normalized_code": "nzl14",
+    "title": "Matthew Garbett",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL15",
+    "normalized_code": "nzl15",
+    "title": "Marko Stamenić",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL16",
+    "normalized_code": "nzl16",
+    "title": "Ben Old",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL17",
+    "normalized_code": "nzl17",
+    "title": "Chris Wood",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL18",
+    "normalized_code": "nzl18",
+    "title": "Elijah Just",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL19",
+    "normalized_code": "nzl19",
+    "title": "Callum McCowatt",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "NZL20",
+    "normalized_code": "nzl20",
+    "title": "Kosta Barbarouses",
+    "section": "New Zealand",
+    "country": "New Zealand",
+    "type": "standard"
+  },
+  {
+    "code": "ESP1",
+    "normalized_code": "esp1",
+    "title": "Emblem",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "foil"
+  },
+  {
+    "code": "ESP2",
+    "normalized_code": "esp2",
+    "title": "Unai Simon",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP3",
+    "normalized_code": "esp3",
+    "title": "Robin Le Normand",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP4",
+    "normalized_code": "esp4",
+    "title": "Aymeric Laporte",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP5",
+    "normalized_code": "esp5",
+    "title": "Dean Huijsen",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP6",
+    "normalized_code": "esp6",
+    "title": "Pedro Porro",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP7",
+    "normalized_code": "esp7",
+    "title": "Dani Carvajal",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP8",
+    "normalized_code": "esp8",
+    "title": "Marc Cucurella",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP9",
+    "normalized_code": "esp9",
+    "title": "Martín Zubimendi",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP10",
+    "normalized_code": "esp10",
+    "title": "Rodri",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP11",
+    "normalized_code": "esp11",
+    "title": "Pedri",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP12",
+    "normalized_code": "esp12",
+    "title": "Fabian Ruiz",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP13",
+    "normalized_code": "esp13",
+    "title": "Team Photo",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP14",
+    "normalized_code": "esp14",
+    "title": "Mikel Merino",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP15",
+    "normalized_code": "esp15",
+    "title": "Lamine Yamal",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP16",
+    "normalized_code": "esp16",
+    "title": "Dani Olmo",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP17",
+    "normalized_code": "esp17",
+    "title": "Nico Williams",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP18",
+    "normalized_code": "esp18",
+    "title": "Ferran Torres",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP19",
+    "normalized_code": "esp19",
+    "title": "Álvaro Morata",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "ESP20",
+    "normalized_code": "esp20",
+    "title": "Mikel Oyarzabal",
+    "section": "Spain",
+    "country": "Spain",
+    "type": "standard"
+  },
+  {
+    "code": "CPV1",
+    "normalized_code": "cpv1",
+    "title": "Emblem",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "foil"
+  },
+  {
+    "code": "CPV2",
+    "normalized_code": "cpv2",
+    "title": "Vozinha",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV3",
+    "normalized_code": "cpv3",
+    "title": "Logan Costa",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV4",
+    "normalized_code": "cpv4",
+    "title": "Pico",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV5",
+    "normalized_code": "cpv5",
+    "title": "Diney",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV6",
+    "normalized_code": "cpv6",
+    "title": "Steven Moreira",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV7",
+    "normalized_code": "cpv7",
+    "title": "Wagner Pina",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV8",
+    "normalized_code": "cpv8",
+    "title": "Joao Paulo",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV9",
+    "normalized_code": "cpv9",
+    "title": "Yannick Semedo",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV10",
+    "normalized_code": "cpv10",
+    "title": "Kevin Pina",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV11",
+    "normalized_code": "cpv11",
+    "title": "Patrick Andrade",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV12",
+    "normalized_code": "cpv12",
+    "title": "Jamiro Monteiro",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV13",
+    "normalized_code": "cpv13",
+    "title": "Team Photo",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV14",
+    "normalized_code": "cpv14",
+    "title": "Deroy Duarte",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV15",
+    "normalized_code": "cpv15",
+    "title": "Garry Rodrigues",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV16",
+    "normalized_code": "cpv16",
+    "title": "Jovane Cabral",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV17",
+    "normalized_code": "cpv17",
+    "title": "Ryan Mendes",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV18",
+    "normalized_code": "cpv18",
+    "title": "Dailon Livramento",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV19",
+    "normalized_code": "cpv19",
+    "title": "Willy Semedo",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "CPV20",
+    "normalized_code": "cpv20",
+    "title": "Bebe",
+    "section": "Cape Verde",
+    "country": "Cape Verde",
+    "type": "standard"
+  },
+  {
+    "code": "KSA1",
+    "normalized_code": "ksa1",
+    "title": "Emblem",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "foil"
+  },
+  {
+    "code": "KSA2",
+    "normalized_code": "ksa2",
+    "title": "Nawaf Alaqidi",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA3",
+    "normalized_code": "ksa3",
+    "title": "Abdulrahman Al-Sanbi",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA4",
+    "normalized_code": "ksa4",
+    "title": "Saud Abdulhamid",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA5",
+    "normalized_code": "ksa5",
+    "title": "Nawaf Bouwashl",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA6",
+    "normalized_code": "ksa6",
+    "title": "Jihad Thakri",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA7",
+    "normalized_code": "ksa7",
+    "title": "Moteb Al-Harbi",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA8",
+    "normalized_code": "ksa8",
+    "title": "Hassan Altambakti",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA9",
+    "normalized_code": "ksa9",
+    "title": "Musab Aljuwayr",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA10",
+    "normalized_code": "ksa10",
+    "title": "Ziyad Aljohani",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA11",
+    "normalized_code": "ksa11",
+    "title": "Abdullah Alkhaibari",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA12",
+    "normalized_code": "ksa12",
+    "title": "Nasser Aldawsari",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA13",
+    "normalized_code": "ksa13",
+    "title": "Team Photo",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA14",
+    "normalized_code": "ksa14",
+    "title": "Saleh Abu Alshamat",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA15",
+    "normalized_code": "ksa15",
+    "title": "Marwan Alsahafi",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA16",
+    "normalized_code": "ksa16",
+    "title": "Salem Aldawsari",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA17",
+    "normalized_code": "ksa17",
+    "title": "Abdulrahman Al-Aboud",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA18",
+    "normalized_code": "ksa18",
+    "title": "Feras Akbrikan",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA19",
+    "normalized_code": "ksa19",
+    "title": "Saleh Alshehri",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "KSA20",
+    "normalized_code": "ksa20",
+    "title": "Abdullah Al-Hamdan",
+    "section": "Saudi Arabia",
+    "country": "Saudi Arabia",
+    "type": "standard"
+  },
+  {
+    "code": "URU1",
+    "normalized_code": "uru1",
+    "title": "Emblem",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "foil"
+  },
+  {
+    "code": "URU2",
+    "normalized_code": "uru2",
+    "title": "Sergio Rochet",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU3",
+    "normalized_code": "uru3",
+    "title": "Santiago Mele",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU4",
+    "normalized_code": "uru4",
+    "title": "Ronald Araujo",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU5",
+    "normalized_code": "uru5",
+    "title": "José María Giménez",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU6",
+    "normalized_code": "uru6",
+    "title": "Sebastian Caceres",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU7",
+    "normalized_code": "uru7",
+    "title": "Mathias Olivera",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU8",
+    "normalized_code": "uru8",
+    "title": "Guillermo Varela",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU9",
+    "normalized_code": "uru9",
+    "title": "Nahitan Nandez",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU10",
+    "normalized_code": "uru10",
+    "title": "Federico Valverde",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU11",
+    "normalized_code": "uru11",
+    "title": "Giorgian De Arrascaeta",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU12",
+    "normalized_code": "uru12",
+    "title": "Rodrigo Bentancur",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU13",
+    "normalized_code": "uru13",
+    "title": "Team Photo",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU14",
+    "normalized_code": "uru14",
+    "title": "Manuel Ugarte",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU15",
+    "normalized_code": "uru15",
+    "title": "Nicolás de la Cruz",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU16",
+    "normalized_code": "uru16",
+    "title": "Maxi Araujo",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU17",
+    "normalized_code": "uru17",
+    "title": "Darwin Núñez",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU18",
+    "normalized_code": "uru18",
+    "title": "Federico Viñas",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU19",
+    "normalized_code": "uru19",
+    "title": "Rodrigo Aguirre",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "URU20",
+    "normalized_code": "uru20",
+    "title": "Facundo Pellistri",
+    "section": "Uruguay",
+    "country": "Uruguay",
+    "type": "standard"
+  },
+  {
+    "code": "FRA1",
+    "normalized_code": "fra1",
+    "title": "Emblem",
+    "section": "France",
+    "country": "France",
+    "type": "foil"
+  },
+  {
+    "code": "FRA2",
+    "normalized_code": "fra2",
+    "title": "Mike Maignan",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA3",
+    "normalized_code": "fra3",
+    "title": "Theo Hernandez",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA4",
+    "normalized_code": "fra4",
+    "title": "William Saliba",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA5",
+    "normalized_code": "fra5",
+    "title": "Jules Kounde",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA6",
+    "normalized_code": "fra6",
+    "title": "Ibrahima Konate",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA7",
+    "normalized_code": "fra7",
+    "title": "Dayot Upamecano",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA8",
+    "normalized_code": "fra8",
+    "title": "Lucas Digne",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA9",
+    "normalized_code": "fra9",
+    "title": "Aurélien Tchouaméni",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA10",
+    "normalized_code": "fra10",
+    "title": "Eduardo Camavinga",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA11",
+    "normalized_code": "fra11",
+    "title": "Manu Kone",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA12",
+    "normalized_code": "fra12",
+    "title": "Adrien Rabiot",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA13",
+    "normalized_code": "fra13",
+    "title": "Team Photo",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA14",
+    "normalized_code": "fra14",
+    "title": "Michael Olise",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA15",
+    "normalized_code": "fra15",
+    "title": "Ousmane Dembele",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA16",
+    "normalized_code": "fra16",
+    "title": "Bradley Barcola",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA17",
+    "normalized_code": "fra17",
+    "title": "Désiré Doué",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA18",
+    "normalized_code": "fra18",
+    "title": "Kingsley Coman",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA19",
+    "normalized_code": "fra19",
+    "title": "Hugo Ekitike",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "FRA20",
+    "normalized_code": "fra20",
+    "title": "Kylian Mbappe",
+    "section": "France",
+    "country": "France",
+    "type": "standard"
+  },
+  {
+    "code": "SEN1",
+    "normalized_code": "sen1",
+    "title": "Emblem",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "foil"
+  },
+  {
+    "code": "SEN2",
+    "normalized_code": "sen2",
+    "title": "Eduardo Mendy",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN3",
+    "normalized_code": "sen3",
+    "title": "Yehvann Diouf",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN4",
+    "normalized_code": "sen4",
+    "title": "Moussa Niakhaté",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN5",
+    "normalized_code": "sen5",
+    "title": "Abdoulaye Seck",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN6",
+    "normalized_code": "sen6",
+    "title": "Ismail Jakobs",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN7",
+    "normalized_code": "sen7",
+    "title": "El Hadji Malick Diouf",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN8",
+    "normalized_code": "sen8",
+    "title": "Kalidou Koulibaly",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN9",
+    "normalized_code": "sen9",
+    "title": "Idrissa Gana Gueye",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN10",
+    "normalized_code": "sen10",
+    "title": "Pape Matar Sarr",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN11",
+    "normalized_code": "sen11",
+    "title": "Pape Gueye",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN12",
+    "normalized_code": "sen12",
+    "title": "Habib Diarra",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN13",
+    "normalized_code": "sen13",
+    "title": "Team Photo",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN14",
+    "normalized_code": "sen14",
+    "title": "Lamine Camara",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN15",
+    "normalized_code": "sen15",
+    "title": "Sadio Mane",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN16",
+    "normalized_code": "sen16",
+    "title": "Ismaïla Sarr",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN17",
+    "normalized_code": "sen17",
+    "title": "Boulaye Dia",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN18",
+    "normalized_code": "sen18",
+    "title": "Iliman Ndiaye",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN19",
+    "normalized_code": "sen19",
+    "title": "Nicolas Jackson",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "SEN20",
+    "normalized_code": "sen20",
+    "title": "Krepin Diatta",
+    "section": "Senegal",
+    "country": "Senegal",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ1",
+    "normalized_code": "irq1",
+    "title": "Emblem",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "foil"
+  },
+  {
+    "code": "IRQ2",
+    "normalized_code": "irq2",
+    "title": "Jalal Hassan",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ3",
+    "normalized_code": "irq3",
+    "title": "Rebin Sulaka",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ4",
+    "normalized_code": "irq4",
+    "title": "Hussein Ali",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ5",
+    "normalized_code": "irq5",
+    "title": "Akam Hashem",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ6",
+    "normalized_code": "irq6",
+    "title": "Merchas Doski",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ7",
+    "normalized_code": "irq7",
+    "title": "Zaid Tahseen",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ8",
+    "normalized_code": "irq8",
+    "title": "Manaf Younis",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ9",
+    "normalized_code": "irq9",
+    "title": "Zidane Iqbal",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ10",
+    "normalized_code": "irq10",
+    "title": "Amir Al-Ammari",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ11",
+    "normalized_code": "irq11",
+    "title": "Ibrahim Bavesh",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ12",
+    "normalized_code": "irq12",
+    "title": "Ali Jasim",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ13",
+    "normalized_code": "irq13",
+    "title": "Team Photo",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ14",
+    "normalized_code": "irq14",
+    "title": "Youssef Amyn",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ15",
+    "normalized_code": "irq15",
+    "title": "Aimar Sher",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ16",
+    "normalized_code": "irq16",
+    "title": "Marko Farji",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ17",
+    "normalized_code": "irq17",
+    "title": "Osama Rashid",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ18",
+    "normalized_code": "irq18",
+    "title": "Ali Al-Hamadi",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ19",
+    "normalized_code": "irq19",
+    "title": "Aymen Hussein",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "IRQ20",
+    "normalized_code": "irq20",
+    "title": "Mohanad Ali",
+    "section": "Iraq",
+    "country": "Iraq",
+    "type": "standard"
+  },
+  {
+    "code": "NOR1",
+    "normalized_code": "nor1",
+    "title": "Emblem",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "foil"
+  },
+  {
+    "code": "NOR2",
+    "normalized_code": "nor2",
+    "title": "Orjan Nyland",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR3",
+    "normalized_code": "nor3",
+    "title": "Julian Ryerson",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR4",
+    "normalized_code": "nor4",
+    "title": "Leo Ostigård",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR5",
+    "normalized_code": "nor5",
+    "title": "Kristoffer Vassbakk Ajer",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR6",
+    "normalized_code": "nor6",
+    "title": "Marcus Holmgren Pedersen",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR7",
+    "normalized_code": "nor7",
+    "title": "David Møller Wolfe",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR8",
+    "normalized_code": "nor8",
+    "title": "Torbjørn Heggem",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR9",
+    "normalized_code": "nor9",
+    "title": "Morten Thorsby",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR10",
+    "normalized_code": "nor10",
+    "title": "Martin Ødegaard",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR11",
+    "normalized_code": "nor11",
+    "title": "Sander Berge",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR12",
+    "normalized_code": "nor12",
+    "title": "Andreas Schjelderup",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR13",
+    "normalized_code": "nor13",
+    "title": "Team Photo",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR14",
+    "normalized_code": "nor14",
+    "title": "Patrick Berg",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR15",
+    "normalized_code": "nor15",
+    "title": "Erling Haaland",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR16",
+    "normalized_code": "nor16",
+    "title": "Alexander Sørloth",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR17",
+    "normalized_code": "nor17",
+    "title": "Aron Dønnum",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR18",
+    "normalized_code": "nor18",
+    "title": "Jorgen Strand Larsen",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR19",
+    "normalized_code": "nor19",
+    "title": "Antonio Nusa",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "NOR20",
+    "normalized_code": "nor20",
+    "title": "Oscar Bobb",
+    "section": "Norway",
+    "country": "Norway",
+    "type": "standard"
+  },
+  {
+    "code": "ARG1",
+    "normalized_code": "arg1",
+    "title": "Emblem",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "foil"
+  },
+  {
+    "code": "ARG2",
+    "normalized_code": "arg2",
+    "title": "Emiliano Martinez",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG3",
+    "normalized_code": "arg3",
+    "title": "Nahuel Molina",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG4",
+    "normalized_code": "arg4",
+    "title": "Cristian Romero",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG5",
+    "normalized_code": "arg5",
+    "title": "Nicolas Otamendi",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG6",
+    "normalized_code": "arg6",
+    "title": "Nicolas Tagliafico",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG7",
+    "normalized_code": "arg7",
+    "title": "Leonardo Balerdi",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG8",
+    "normalized_code": "arg8",
+    "title": "Enzo Fernandez",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG9",
+    "normalized_code": "arg9",
+    "title": "Alexis Mac Allister",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG10",
+    "normalized_code": "arg10",
+    "title": "Rodrigo De Paul",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG11",
+    "normalized_code": "arg11",
+    "title": "Exequiel Palacios",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG12",
+    "normalized_code": "arg12",
+    "title": "Leandro Paredes",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG13",
+    "normalized_code": "arg13",
+    "title": "Team Photo",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG14",
+    "normalized_code": "arg14",
+    "title": "Nico Paz",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG15",
+    "normalized_code": "arg15",
+    "title": "Franco Mastantuono",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG16",
+    "normalized_code": "arg16",
+    "title": "Nico Gonzalez",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG17",
+    "normalized_code": "arg17",
+    "title": "Lionel Messi",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG18",
+    "normalized_code": "arg18",
+    "title": "Lautaro Martinez",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG19",
+    "normalized_code": "arg19",
+    "title": "Julian Alvarez",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ARG20",
+    "normalized_code": "arg20",
+    "title": "Giuliano Simeone",
+    "section": "Argentina",
+    "country": "Argentina",
+    "type": "standard"
+  },
+  {
+    "code": "ALG1",
+    "normalized_code": "alg1",
+    "title": "Emblem",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "foil"
+  },
+  {
+    "code": "ALG2",
+    "normalized_code": "alg2",
+    "title": "Alexis Guendouz",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG3",
+    "normalized_code": "alg3",
+    "title": "Ramy Bensebaini",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG4",
+    "normalized_code": "alg4",
+    "title": "Youcef Atal",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG5",
+    "normalized_code": "alg5",
+    "title": "Rayan Aït-Nouri",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG6",
+    "normalized_code": "alg6",
+    "title": "Mohamed Amine Tougai",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG7",
+    "normalized_code": "alg7",
+    "title": "Aïssa Mandi",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG8",
+    "normalized_code": "alg8",
+    "title": "Ismael Bennacer",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG9",
+    "normalized_code": "alg9",
+    "title": "Houssem Aquar",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG10",
+    "normalized_code": "alg10",
+    "title": "Hicham Boudaoui",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG11",
+    "normalized_code": "alg11",
+    "title": "Ramiz Zerrouki",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG12",
+    "normalized_code": "alg12",
+    "title": "Nabil Bentalab",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG13",
+    "normalized_code": "alg13",
+    "title": "Team Photo",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG14",
+    "normalized_code": "alg14",
+    "title": "Farés Chaibi",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG15",
+    "normalized_code": "alg15",
+    "title": "Riyad Mahrez",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG16",
+    "normalized_code": "alg16",
+    "title": "Said Benrahma",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG17",
+    "normalized_code": "alg17",
+    "title": "Anis Hadj Moussa",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG18",
+    "normalized_code": "alg18",
+    "title": "Amine Gouiri",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG19",
+    "normalized_code": "alg19",
+    "title": "Baghdad Bounedjah",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "ALG20",
+    "normalized_code": "alg20",
+    "title": "Mohammed Amoura",
+    "section": "Algeria",
+    "country": "Algeria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT1",
+    "normalized_code": "aut1",
+    "title": "Emblem",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "foil"
+  },
+  {
+    "code": "AUT2",
+    "normalized_code": "aut2",
+    "title": "Alexander Schlager",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT3",
+    "normalized_code": "aut3",
+    "title": "Patrick Pentz",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT4",
+    "normalized_code": "aut4",
+    "title": "David Alaba",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT5",
+    "normalized_code": "aut5",
+    "title": "Kevin Danso",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT6",
+    "normalized_code": "aut6",
+    "title": "Philipp Lienhart",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT7",
+    "normalized_code": "aut7",
+    "title": "Stefan Posch",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT8",
+    "normalized_code": "aut8",
+    "title": "Phillipp Mwene",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT9",
+    "normalized_code": "aut9",
+    "title": "Alexander Prass",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT10",
+    "normalized_code": "aut10",
+    "title": "Xavier Schlager",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT11",
+    "normalized_code": "aut11",
+    "title": "Marcel Sabitzer",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT12",
+    "normalized_code": "aut12",
+    "title": "Konrad Laimer",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT13",
+    "normalized_code": "aut13",
+    "title": "Team Photo",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT14",
+    "normalized_code": "aut14",
+    "title": "Florian Grillitsch",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT15",
+    "normalized_code": "aut15",
+    "title": "Nicolas Seiwald",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT16",
+    "normalized_code": "aut16",
+    "title": "Romano Schmid",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT17",
+    "normalized_code": "aut17",
+    "title": "Patrick Wimmer",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT18",
+    "normalized_code": "aut18",
+    "title": "Christoph Baumgartner",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT19",
+    "normalized_code": "aut19",
+    "title": "Michael Gregoritsch",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "AUT20",
+    "normalized_code": "aut20",
+    "title": "Marko Arnautović",
+    "section": "Austria",
+    "country": "Austria",
+    "type": "standard"
+  },
+  {
+    "code": "JOR1",
+    "normalized_code": "jor1",
+    "title": "Emblem",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "foil"
+  },
+  {
+    "code": "JOR2",
+    "normalized_code": "jor2",
+    "title": "Yazeed Abulaila",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR3",
+    "normalized_code": "jor3",
+    "title": "Ihsan Haddad",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR4",
+    "normalized_code": "jor4",
+    "title": "Mohammad Abu Hashish",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR5",
+    "normalized_code": "jor5",
+    "title": "Yazan Al-Arab",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR6",
+    "normalized_code": "jor6",
+    "title": "Abdallah Nasib",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR7",
+    "normalized_code": "jor7",
+    "title": "Saleem Obaid",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR8",
+    "normalized_code": "jor8",
+    "title": "Mohammad Abualnadi",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR9",
+    "normalized_code": "jor9",
+    "title": "Ibrahim Saadeh",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR10",
+    "normalized_code": "jor10",
+    "title": "Nizar Al-Rashdan",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR11",
+    "normalized_code": "jor11",
+    "title": "Noor Al-Rawabdeh",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR12",
+    "normalized_code": "jor12",
+    "title": "Mohannad Abu Taha",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR13",
+    "normalized_code": "jor13",
+    "title": "Team Photo",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR14",
+    "normalized_code": "jor14",
+    "title": "Amer Jamous",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR15",
+    "normalized_code": "jor15",
+    "title": "Musa Al-Taamari",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR16",
+    "normalized_code": "jor16",
+    "title": "Yazan Al-Naimat",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR17",
+    "normalized_code": "jor17",
+    "title": "Mahmoud Al-Mardi",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR18",
+    "normalized_code": "jor18",
+    "title": "Ali Olwan",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR19",
+    "normalized_code": "jor19",
+    "title": "Mohammad Abu Zrayq",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "JOR20",
+    "normalized_code": "jor20",
+    "title": "Ibrahim Sabra",
+    "section": "Jordan",
+    "country": "Jordan",
+    "type": "standard"
+  },
+  {
+    "code": "POR1",
+    "normalized_code": "por1",
+    "title": "Emblem",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "foil"
+  },
+  {
+    "code": "POR2",
+    "normalized_code": "por2",
+    "title": "Diogo Costa",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR3",
+    "normalized_code": "por3",
+    "title": "Jose Sa",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR4",
+    "normalized_code": "por4",
+    "title": "Ruben Dias",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR5",
+    "normalized_code": "por5",
+    "title": "João Cancelo",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR6",
+    "normalized_code": "por6",
+    "title": "Diogo Dalot",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR7",
+    "normalized_code": "por7",
+    "title": "Nuno Mendes",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR8",
+    "normalized_code": "por8",
+    "title": "Gonçalo Inácio",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR9",
+    "normalized_code": "por9",
+    "title": "Bernardo Silva",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR10",
+    "normalized_code": "por10",
+    "title": "Bruno Fernandes",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR11",
+    "normalized_code": "por11",
+    "title": "Ruben Neves",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR12",
+    "normalized_code": "por12",
+    "title": "Vitinha",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR13",
+    "normalized_code": "por13",
+    "title": "Team Photo",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR14",
+    "normalized_code": "por14",
+    "title": "João Neves",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR15",
+    "normalized_code": "por15",
+    "title": "Cristiano Ronaldo",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR16",
+    "normalized_code": "por16",
+    "title": "Francisco Trincao",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR17",
+    "normalized_code": "por17",
+    "title": "João Felix",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR18",
+    "normalized_code": "por18",
+    "title": "Gonçalo Ramos",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR19",
+    "normalized_code": "por19",
+    "title": "Pedro Neto",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "POR20",
+    "normalized_code": "por20",
+    "title": "Rafael Leão",
+    "section": "Portugal",
+    "country": "Portugal",
+    "type": "standard"
+  },
+  {
+    "code": "COD1",
+    "normalized_code": "cod1",
+    "title": "Emblem",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "foil"
+  },
+  {
+    "code": "COD2",
+    "normalized_code": "cod2",
+    "title": "Lionel Mpasi",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD3",
+    "normalized_code": "cod3",
+    "title": "Aaron Wan-Bissaka",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD4",
+    "normalized_code": "cod4",
+    "title": "Axel Tuanzebe",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD5",
+    "normalized_code": "cod5",
+    "title": "Arthur Masuaku",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD6",
+    "normalized_code": "cod6",
+    "title": "Chancel Mbemba",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD7",
+    "normalized_code": "cod7",
+    "title": "Joris Kayembe",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD8",
+    "normalized_code": "cod8",
+    "title": "Charles Pickel",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD9",
+    "normalized_code": "cod9",
+    "title": "Ngal&#039;ayel Mukau",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD10",
+    "normalized_code": "cod10",
+    "title": "Edo Kayembe",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD11",
+    "normalized_code": "cod11",
+    "title": "Samuel Moutoussamy",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD12",
+    "normalized_code": "cod12",
+    "title": "Noah Sadiki",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD13",
+    "normalized_code": "cod13",
+    "title": "Team Photo",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD14",
+    "normalized_code": "cod14",
+    "title": "Théo Bongonda",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD15",
+    "normalized_code": "cod15",
+    "title": "Meschak Elia",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD16",
+    "normalized_code": "cod16",
+    "title": "Yoane Wissa",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD17",
+    "normalized_code": "cod17",
+    "title": "Brian Cipenga",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD18",
+    "normalized_code": "cod18",
+    "title": "Fiston Mayele",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD19",
+    "normalized_code": "cod19",
+    "title": "Cédric Bakambu",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "COD20",
+    "normalized_code": "cod20",
+    "title": "Nathanaël Mbuku",
+    "section": "Congo DR",
+    "country": "Congo DR",
+    "type": "standard"
+  },
+  {
+    "code": "UZB1",
+    "normalized_code": "uzb1",
+    "title": "Emblem",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "foil"
+  },
+  {
+    "code": "UZB2",
+    "normalized_code": "uzb2",
+    "title": "Utkir Yusupov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB3",
+    "normalized_code": "uzb3",
+    "title": "Farrukh Savfiev",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB4",
+    "normalized_code": "uzb4",
+    "title": "Sherzod Nasrullaev",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB5",
+    "normalized_code": "uzb5",
+    "title": "Umar Eshmurodov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB6",
+    "normalized_code": "uzb6",
+    "title": "Husniddin Aliqulov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB7",
+    "normalized_code": "uzb7",
+    "title": "Rustamjon Ashurmatov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB8",
+    "normalized_code": "uzb8",
+    "title": "Khojiakbar Alijonov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB9",
+    "normalized_code": "uzb9",
+    "title": "Abdukodir Khusanov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB10",
+    "normalized_code": "uzb10",
+    "title": "Odiljon Hamrobekov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB11",
+    "normalized_code": "uzb11",
+    "title": "Otabek Shukurov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB12",
+    "normalized_code": "uzb12",
+    "title": "Jamshid Iskanderov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB13",
+    "normalized_code": "uzb13",
+    "title": "Team Photo",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB14",
+    "normalized_code": "uzb14",
+    "title": "Azizbek Turgunboev",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB15",
+    "normalized_code": "uzb15",
+    "title": "Khojimat Erkinov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB16",
+    "normalized_code": "uzb16",
+    "title": "Eldor Shomurodov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB17",
+    "normalized_code": "uzb17",
+    "title": "Oston Urunov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB18",
+    "normalized_code": "uzb18",
+    "title": "Jaloliddin Masharipov",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB19",
+    "normalized_code": "uzb19",
+    "title": "Igor Sergeev",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "UZB20",
+    "normalized_code": "uzb20",
+    "title": "Abbosbek Fayzullaev",
+    "section": "Uzbekistan",
+    "country": "Uzbekistan",
+    "type": "standard"
+  },
+  {
+    "code": "COL1",
+    "normalized_code": "col1",
+    "title": "Emblem",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "foil"
+  },
+  {
+    "code": "COL2",
+    "normalized_code": "col2",
+    "title": "Camilo Vargas",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL3",
+    "normalized_code": "col3",
+    "title": "David Ospina",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL4",
+    "normalized_code": "col4",
+    "title": "Dávinson Sánchez",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL5",
+    "normalized_code": "col5",
+    "title": "Yerry Mina",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL6",
+    "normalized_code": "col6",
+    "title": "Daniel Munoz",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL7",
+    "normalized_code": "col7",
+    "title": "Johan Mojica",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL8",
+    "normalized_code": "col8",
+    "title": "Jhon Lucumí",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL9",
+    "normalized_code": "col9",
+    "title": "Santiago Arias",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL10",
+    "normalized_code": "col10",
+    "title": "Jefferson Lerma",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL11",
+    "normalized_code": "col11",
+    "title": "Kevin Castaño",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL12",
+    "normalized_code": "col12",
+    "title": "Richard Rios",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL13",
+    "normalized_code": "col13",
+    "title": "Team Photo",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL14",
+    "normalized_code": "col14",
+    "title": "James Rodriguez",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL15",
+    "normalized_code": "col15",
+    "title": "Juan Fernando Quintero",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL16",
+    "normalized_code": "col16",
+    "title": "Jorge Carrascal",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL17",
+    "normalized_code": "col17",
+    "title": "Jon Arias",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL18",
+    "normalized_code": "col18",
+    "title": "Jhon Cordova",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL19",
+    "normalized_code": "col19",
+    "title": "Luis Suarez",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "COL20",
+    "normalized_code": "col20",
+    "title": "Luis Diaz",
+    "section": "Colombia",
+    "country": "Colombia",
+    "type": "standard"
+  },
+  {
+    "code": "ENG1",
+    "normalized_code": "eng1",
+    "title": "Emblem",
+    "section": "England",
+    "country": "England",
+    "type": "foil"
+  },
+  {
+    "code": "ENG2",
+    "normalized_code": "eng2",
+    "title": "Jordan Pickford",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG3",
+    "normalized_code": "eng3",
+    "title": "John Stones",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG4",
+    "normalized_code": "eng4",
+    "title": "Marc Guéhi",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG5",
+    "normalized_code": "eng5",
+    "title": "Ezri Konsa",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG6",
+    "normalized_code": "eng6",
+    "title": "Trent Alexander-Arnold",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG7",
+    "normalized_code": "eng7",
+    "title": "Reece James",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG8",
+    "normalized_code": "eng8",
+    "title": "Dan Burn",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG9",
+    "normalized_code": "eng9",
+    "title": "Jordan Henderson",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG10",
+    "normalized_code": "eng10",
+    "title": "Declan Rice",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG11",
+    "normalized_code": "eng11",
+    "title": "Jude Bellingham",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG12",
+    "normalized_code": "eng12",
+    "title": "Cole Palmer",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG13",
+    "normalized_code": "eng13",
+    "title": "Team Photo",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG14",
+    "normalized_code": "eng14",
+    "title": "Morgan Rogers",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG15",
+    "normalized_code": "eng15",
+    "title": "Anthony Gordon",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG16",
+    "normalized_code": "eng16",
+    "title": "Phil Foden",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG17",
+    "normalized_code": "eng17",
+    "title": "Bukayo Saka",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG18",
+    "normalized_code": "eng18",
+    "title": "Harry Kane",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG19",
+    "normalized_code": "eng19",
+    "title": "Marcus Rashford",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "ENG20",
+    "normalized_code": "eng20",
+    "title": "Ollie Watkins",
+    "section": "England",
+    "country": "England",
+    "type": "standard"
+  },
+  {
+    "code": "CRO1",
+    "normalized_code": "cro1",
+    "title": "Emblem",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "foil"
+  },
+  {
+    "code": "CRO2",
+    "normalized_code": "cro2",
+    "title": "Dominik Livaković",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO3",
+    "normalized_code": "cro3",
+    "title": "Duje Caleta-Car",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO4",
+    "normalized_code": "cro4",
+    "title": "Josko Gvardiol",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO5",
+    "normalized_code": "cro5",
+    "title": "Josip Stanišić",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO6",
+    "normalized_code": "cro6",
+    "title": "Luka Vušković",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO7",
+    "normalized_code": "cro7",
+    "title": "Josip Sutalo",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO8",
+    "normalized_code": "cro8",
+    "title": "Kristijan Jakic",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO9",
+    "normalized_code": "cro9",
+    "title": "Luka Modrić",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO10",
+    "normalized_code": "cro10",
+    "title": "Mateo Kovacic",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO11",
+    "normalized_code": "cro11",
+    "title": "Martin Baturina",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO12",
+    "normalized_code": "cro12",
+    "title": "Lovro Majer",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO13",
+    "normalized_code": "cro13",
+    "title": "Team Photo",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO14",
+    "normalized_code": "cro14",
+    "title": "Mario Pasalic",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO15",
+    "normalized_code": "cro15",
+    "title": "Petar Sucic",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO16",
+    "normalized_code": "cro16",
+    "title": "Ivan Perišić",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO17",
+    "normalized_code": "cro17",
+    "title": "Marco Pasalic",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO18",
+    "normalized_code": "cro18",
+    "title": "Ante Budimir",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO19",
+    "normalized_code": "cro19",
+    "title": "Andrej Kramarić",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "CRO20",
+    "normalized_code": "cro20",
+    "title": "Franjo Ivanovic",
+    "section": "Croatia",
+    "country": "Croatia",
+    "type": "standard"
+  },
+  {
+    "code": "GHA1",
+    "normalized_code": "gha1",
+    "title": "Emblem",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "foil"
+  },
+  {
+    "code": "GHA2",
+    "normalized_code": "gha2",
+    "title": "Lawrence Ati Zigi",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA3",
+    "normalized_code": "gha3",
+    "title": "Tariq Lamptey",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA4",
+    "normalized_code": "gha4",
+    "title": "Mohammed Salisu",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA5",
+    "normalized_code": "gha5",
+    "title": "Alidu Seidu",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA6",
+    "normalized_code": "gha6",
+    "title": "Alexander Djiku",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA7",
+    "normalized_code": "gha7",
+    "title": "Gideon Mensah",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA8",
+    "normalized_code": "gha8",
+    "title": "Caleb Yirenkyi",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA9",
+    "normalized_code": "gha9",
+    "title": "Abdul Issahaku Fatawu",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA10",
+    "normalized_code": "gha10",
+    "title": "Thomas Partey",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA11",
+    "normalized_code": "gha11",
+    "title": "Salis Abdul Samed",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA12",
+    "normalized_code": "gha12",
+    "title": "Kamaldeen Sulemana",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA13",
+    "normalized_code": "gha13",
+    "title": "Team Photo",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA14",
+    "normalized_code": "gha14",
+    "title": "Mohammed Kudus",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA15",
+    "normalized_code": "gha15",
+    "title": "Inaki Williams",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA16",
+    "normalized_code": "gha16",
+    "title": "Jordan Ayew",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA17",
+    "normalized_code": "gha17",
+    "title": "Andrew Ayew",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA18",
+    "normalized_code": "gha18",
+    "title": "Joseph Paintsil",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA19",
+    "normalized_code": "gha19",
+    "title": "Osman Bukari",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "GHA20",
+    "normalized_code": "gha20",
+    "title": "Antoine Semenyo",
+    "section": "Ghana",
+    "country": "Ghana",
+    "type": "standard"
+  },
+  {
+    "code": "PAN1",
+    "normalized_code": "pan1",
+    "title": "Emblem",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "foil"
+  },
+  {
+    "code": "PAN2",
+    "normalized_code": "pan2",
+    "title": "Orlando Mosquera",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN3",
+    "normalized_code": "pan3",
+    "title": "Luis Mejia",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN4",
+    "normalized_code": "pan4",
+    "title": "Fidel Escobar",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN5",
+    "normalized_code": "pan5",
+    "title": "Andres Andrade",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN6",
+    "normalized_code": "pan6",
+    "title": "Michael Amir Murillo",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN7",
+    "normalized_code": "pan7",
+    "title": "Eric Davis",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN8",
+    "normalized_code": "pan8",
+    "title": "Jose Cordoba",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN9",
+    "normalized_code": "pan9",
+    "title": "Cesar Blackman",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN10",
+    "normalized_code": "pan10",
+    "title": "Cristian Martinez",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN11",
+    "normalized_code": "pan11",
+    "title": "Aníbal Godoy",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN12",
+    "normalized_code": "pan12",
+    "title": "Adalberto Carrasquilla",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN13",
+    "normalized_code": "pan13",
+    "title": "Team Photo",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN14",
+    "normalized_code": "pan14",
+    "title": "Édgar Bárcenas",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN15",
+    "normalized_code": "pan15",
+    "title": "Carlos Harvey",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN16",
+    "normalized_code": "pan16",
+    "title": "Ismael Díaz",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN17",
+    "normalized_code": "pan17",
+    "title": "Jose Fajardo",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN18",
+    "normalized_code": "pan18",
+    "title": "Cecilio Waterman",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN19",
+    "normalized_code": "pan19",
+    "title": "Jose Luiz Rodriguez",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  },
+  {
+    "code": "PAN20",
+    "normalized_code": "pan20",
+    "title": "Alberto Quintero",
+    "section": "Panama",
+    "country": "Panama",
+    "type": "standard"
+  }
+]
